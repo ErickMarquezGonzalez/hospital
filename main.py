@@ -2,6 +2,7 @@ from PyQt6 import QtWidgets, uic
 import sys
 from controllers.login_controller import LoginController
 from controllers.inicio_controller import InicioController
+from controllers.pacientes_controller import PacientesController
 from PyQt6.QtCore import pyqtSignal
 from PyQt6.QtGui import QPalette
 
@@ -30,48 +31,75 @@ class Inicio(QtWidgets.QMainWindow):
         uic.loadUi("./views/inicio.ui", self)
         self.controller = InicioController(self, self)
 
+class Pacientes(QtWidgets.QMainWindow):
+    inicio_signal = pyqtSignal()
+    consultas_signal = pyqtSignal()
+    historial_signal = pyqtSignal()
+    configuracion_signal = pyqtSignal()
+    salir_signal = pyqtSignal()
+
+    def __init__(self):
+        super().__init__()
+        uic.loadUi("./views/pacientes.ui", self)
+        self.controller = PacientesController(self, self)
+
 
 class AppManager:
     def __init__(self):
         self.login_window = Login()
         self.inicio_window = Inicio()
-        self.pacientes_window = Inicio()
+        self.pacientes_window = Pacientes()
         self.consultas_window = Inicio()
         self.historial_window = Inicio()
         self.configuracion_window = Inicio()
 
-        self.login_window.login_successfull.connect(self.show_main_window)
+        self.login_window.login_successfull.connect(self.show_inicio_window)
+
         self.inicio_window.pacientes_signal.connect(self.show_pacientes_window)
         self.inicio_window.consultas_signal.connect(self.show_consultas_window)
         self.inicio_window.historial_signal.connect(self.show_historial_window)
         self.inicio_window.configuracion_signal.connect(self.show_configuracion_window)
         self.inicio_window.salir_signal.connect(self.show_login_window)
 
+        self.pacientes_window.inicio_signal.connect(self.show_inicio_window)
+        self.pacientes_window.consultas_signal.connect(self.show_consultas_window)
+        self.pacientes_window.historial_signal.connect(self.show_historial_window)
+        self.pacientes_window.configuracion_signal.connect(self.show_configuracion_window)
+        self.pacientes_window.salir_signal.connect(self.show_login_window)
+
         self.login_window.show()
 
-    def show_main_window(self):
-        self.inicio_window.show()
-        self.login_window.close()
-
-    def show_pacientes_window(self):
-        self.pacientes_window.show()
-        self.inicio_window.close()
-
-    def show_consultas_window(self):
-        self.consultas_window.show()
-        self.inicio_window.close()
-
-    def show_historial_window(self):
-        self.historial_window.show()
-        self.inicio_window.close()
-
-    def show_configuracion_window(self):
-        self.configuracion_window.show()
-        self.inicio_window.close()
+    def hide_all(self):
+        self.login_window.hide()
+        self.inicio_window.hide()
+        self.pacientes_window.hide()
+        self.consultas_window.hide()
+        self.historial_window.hide()
+        self.configuracion_window.hide()
 
     def show_login_window(self):
+        self.hide_all()
         self.login_window.show()
-        self.inicio_window.close()
+
+    def show_inicio_window(self):
+        self.hide_all()
+        self.inicio_window.show()
+
+    def show_pacientes_window(self):
+        self.hide_all()
+        self.pacientes_window.show()
+
+    def show_consultas_window(self):
+        self.hide_all()
+        self.consultas_window.show()
+
+    def show_historial_window(self):
+        self.hide_all()
+        self.historial_window.show()
+
+    def show_configuracion_window(self):
+        self.hide_all()
+        self.configuracion_window.show()
 
 app = QtWidgets.QApplication(sys.argv)
 manager = AppManager()
