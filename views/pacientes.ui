@@ -11,208 +11,69 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>MainWindow</string>
+   <string>Pacientes - Hospital</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">QFrame#frameContenido {
-	background-color: #eaf4fb;
+   <string notr="true">QWidget {
+    background-color: #eaf4fb;
+    font-family: Arial;
+    font-size: 13px;
+    color: #2c3e6b;
 }
 
-QLabel.labelPaginas {
-	font-size: 11px;
-	color:#7a9bb5;
-	background: transparent;
+QFrame#frameContenido {
+    background-color: #eaf4fb;
 }
-
-QPushButton.btnAbajoIzquierda {
-	background: white;
-	border: 1px solid #c8def0;
-	border-radius: 6px;
-	color: #2a6bac;
-	font-weight: bold;
-}
-
-QPushButton.btnAbajoSeleccionado {
-	background: #2a6bac;
-	border: none;
-	border-radius: 6px;
-	color: white;
-	font-weight: bold;
-}
-
-QPushButton.btnAabajoOtros {
-	background: white;
-	border: 1px solid #c8def0;
-	border-radius: 6px;
-	color: #2a6bac;
-	font-weight: bold;
-}
-
-QPushButton.btnAbajoDerecha{
-	background: white;
-	border: 1px solid #c8def0;
-	border-radius: 6px;
-	color: #2a6bac;
-	font-weight: bold;
-}
-
-QLabel.labelId {
-	font-size: 12px;
-	color: #7aafd4;
-	background: transparent;
-	font-weight: bold;
-}
-
-QLabel.labelNombre {
-	font-size: 13px;
-	color: #2c3e6b;
-	background: transparent;
-}
-
-QLabel.labelVerde {
-	background-color: #d6f5e8;
-	color: #1a7a4a;
-	border-radius: 11px;
-	font-size: 11px;
-	font-weight: bold;
-}
-
-QLabel.labelAmarillo {
-	background: #fff3d6;
-	color: #b07800;
-	border-radius: 11px;
-	font-size: 11px;
-	font-weight: bold;
-}
-
-QLabel.labelRojo {
-	background: #ffe5e5;
-	color: #c0392b;
-	border-radius: 11px;
-	font-size: 11px;
-	font-weight: bold;
-}
-
-QPushButton.btnVer {
-	background: #eaf4fb;
-	border: 1px solid #b5d4ee;
-	border-radius: 6px;
-	color: #2a6bac;
-	font-size: 11px;
-	padding: 4px 10px;
-}
-
-QPushButton.btnEditar {
-	background: #daeaf7;
-	border: none;
-	border-radius: 6px;
-	font-size: 13px;
-	padding: 4px 8px;
-}
-
-QFrame.frameSub {
-	background: white;
-	border-bottom: 2px solid #c8def0;
-}
-
-QFrame.frameFila1 {
-	background: white;
-	border-radius: 8px;
-	border: 1px solid #ddeeff;
-	min-height: 48px;
-	max-height: 48px;
-}
-
-QFrame.frameFila2 {
-	background: #f5faff;
-	border-radius: 8px;
-	border: 1px solid #ddeeff;
-	min-height: 48px;
-	max-height: 48px;
-}
-
-QLabel.labelCol {
-	font-size: 11px;
-	font-weight: bold;
-	color: white;
-	background: transparent;
-}
-QLabel.labelSub {
-	font-size: 17px;
-	font-weight: bold;
-	color: #1b4f8a;
-	background: transparent;
-}
-
-QPushButton.btnPrimario {
-    background-color: #2a6bac;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    padding: 10px;
-    font-size: 12px;
-    font-weight: bold;
-    min-height: 20px;
-}
-QPushButton.btnPrimario:hover {
-    background-color: #1b5490;
-}
-
-QFrame.frameCol {
-	background-color: #2a6bac;
-	border-radius: 8px;
-}
-
 
 QFrame#frameSidebar {
-	background-color: #daeaf7;
-	border-right: 2px solid #b5d4ee;
+    background-color: #daeaf7;
+    border-right: 2px solid #b5d4ee;
 }
 
 QFrame.frameTitulo {
-	background-color: #2a6bac;
+    background-color: #2a6bac;
 }
 
 QLabel.labelTitulo {
-	font-size: 16px;
-	font-weight: bold;
-	color: white;
-	background: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: transparent;
 }
 
 QFrame.frameLogo {
-	font-size: 16px;
-	color: white;
-	background: rgba(255,255,255,0.2);
-	border-radius: 16px;
-	border: 2px solid rgba(255,255,255,0.3);
+    font-size: 16px;
+    color: white;
+    background: rgba(255,255,255,0.2);
+    border-radius: 16px;
+    border: 2px solid rgba(255,255,255,0.3);
 }
 
 QFrame.framePerfil {
-	background: #c8def0;
-	border-radius: 10px;
-	border: 1px solid #b5d4ee;
+    background: #c8def0;
+    border-radius: 10px;
+    border: 1px solid #b5d4ee;
 }
 
 QLabel.labelImgPerfil {
-	border-image: none;
-	font-size: 20px; 
-	background: #eaf4fb;
-	border-radius: 19px;
-	border: 2px solid white;
+    border-image: none;
+    font-size: 20px; 
+    background: #eaf4fb;
+    border-radius: 19px;
+    border: 2px solid white;
 }
 
 QLabel.labelNombrePerfil {
-	font-weight: bold;
-	font-size: 12px;
-	color: #2c3e6b;
-	background: transparent;
+    font-weight: bold;
+    font-size: 12px;
+    color: #2c3e6b;
+    background: transparent;
 }
 
 QLabel.labelSeccionPerfil {
-	font-size: 10px;
-	color: #5a7a99;
-	background: transparent;
+    font-size: 10px;
+    color: #5a7a99;
+    background: transparent;
 }
 
 QPushButton.navActivo {
@@ -227,6 +88,7 @@ QPushButton.navActivo {
     font-weight: bold;
     min-height: 40px;
 }
+
 QPushButton.navItem {
     background: transparent;
     border: none;
@@ -237,8 +99,141 @@ QPushButton.navItem {
     color: #4a6b8a;
     min-height: 40px;
 }
+
 QPushButton.navItem:hover {
     background: #c8def0;
+}
+
+QFrame.frameSub {
+    background: white;
+    border-bottom: 2px solid #c8def0;
+}
+
+QLabel.labelSub {
+    font-size: 17px;
+    font-weight: bold;
+    color: #1b4f8a;
+    background: transparent;
+}
+
+QPushButton.btnPrimario {
+    background-color: #2a6bac;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 36px;
+}
+
+QPushButton.btnPrimario:hover {
+    background-color: #1b5490;
+}
+
+QLineEdit {
+    background-color: #f0f8ff;
+    border: 1.5px solid #b5d4ee;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    min-height: 36px;
+}
+
+QLineEdit:focus {
+    border-color: #2a6bac;
+    background-color: white;
+}
+
+QTableWidget {
+    background-color: white;
+    border: 1px solid #c8def0;
+    border-radius: 12px;
+    gridline-color: #e8f0f8;
+    font-size: 13px;
+    color: #2c3e6b;
+}
+
+QTableWidget::item {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e8f0f8;
+}
+
+QTableWidget::item:selected {
+    background-color: #d6eef8;
+    color: #2a6bac;
+}
+
+QHeaderView::section {
+    background-color: #2a6bac;
+    color: white;
+    padding: 12px 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QPushButton.btnAccion {
+    background: #eaf4fb;
+    border: 1px solid #b5d4ee;
+    border-radius: 6px;
+    color: #2a6bac;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    min-width: 50px;
+}
+
+QPushButton.btnAccion:hover {
+    background: #daeaf7;
+}
+
+QPushButton.btnAccionEditar {
+    background: #daeaf7;
+    border: none;
+    border-radius: 6px;
+    color: #2a6bac;
+    font-size: 14px;
+    padding: 6px 10px;
+    min-width: 36px;
+}
+
+QPushButton.btnAccionEditar:hover {
+    background: #c8def0;
+}
+
+QPushButton.btnAccionEliminar {
+    background: #ffe5e5;
+    border: none;
+    border-radius: 6px;
+    color: #c0392b;
+    font-size: 14px;
+    padding: 6px 10px;
+    min-width: 36px;
+}
+
+QPushButton.btnAccionEliminar:hover {
+    background: #ffd0d0;
+}
+
+QScrollBar:vertical {
+    background: #f0f8ff;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #b5d4ee;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #8bb8d8;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
 }</string>
   </property>
   <widget class="QWidget" name="centralwidget">
@@ -259,359 +254,91 @@ QPushButton.navItem:hover {
      <number>0</number>
     </property>
     <item>
-     <widget class="QFrame" name="frame">
-      <property name="frameShape">
-       <enum>QFrame::StyledPanel</enum>
+     <widget class="QFrame" name="frameSidebar">
+      <property name="minimumSize">
+       <size>
+        <width>220</width>
+        <height>0</height>
+       </size>
       </property>
-      <property name="frameShadow">
-       <enum>QFrame::Raised</enum>
+      <property name="maximumSize">
+       <size>
+        <width>220</width>
+        <height>16777215</height>
+       </size>
       </property>
-      <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <layout class="QVBoxLayout" name="verticalLayout">
        <property name="spacing">
-        <number>0</number>
+        <number>4</number>
        </property>
        <property name="leftMargin">
-        <number>0</number>
+        <number>12</number>
        </property>
        <property name="topMargin">
         <number>0</number>
        </property>
        <property name="rightMargin">
-        <number>0</number>
+        <number>12</number>
        </property>
        <property name="bottomMargin">
-        <number>0</number>
+        <number>16</number>
        </property>
        <item>
-        <widget class="QFrame" name="frameSidebar">
+        <widget class="QFrame" name="frame_2">
          <property name="minimumSize">
           <size>
-           <width>220</width>
-           <height>0</height>
+           <width>0</width>
+           <height>64</height>
           </size>
          </property>
          <property name="maximumSize">
           <size>
-           <width>220</width>
-           <height>16777215</height>
+           <width>16777215</width>
+           <height>64</height>
           </size>
          </property>
-         <property name="styleSheet">
-          <string notr="true"/>
+         <property name="class" stdset="0">
+          <string>frameTitulo</string>
          </property>
-         <layout class="QVBoxLayout" name="verticalLayout">
+         <layout class="QHBoxLayout">
           <property name="spacing">
-           <number>4</number>
+           <number>8</number>
           </property>
           <property name="leftMargin">
-           <number>12</number>
-          </property>
-          <property name="topMargin">
-           <number>0</number>
-          </property>
-          <property name="rightMargin">
-           <number>12</number>
-          </property>
-          <property name="bottomMargin">
-           <number>16</number>
+           <number>14</number>
           </property>
           <item>
-           <widget class="QFrame" name="frame_2">
+           <widget class="QLabel" name="label">
             <property name="minimumSize">
              <size>
-              <width>0</width>
-              <height>64</height>
+              <width>32</width>
+              <height>32</height>
              </size>
             </property>
             <property name="maximumSize">
              <size>
-              <width>16777215</width>
-              <height>64</height>
+              <width>32</width>
+              <height>32</height>
              </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>frameTitulo</string>
-            </property>
-            <layout class="QHBoxLayout">
-             <property name="spacing">
-              <number>8</number>
-             </property>
-             <property name="leftMargin">
-              <number>14</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label">
-               <property name="minimumSize">
-                <size>
-                 <width>32</width>
-                 <height>32</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>32</width>
-                 <height>32</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>✚</string>
-               </property>
-               <property name="alignment">
-                <set>Qt::AlignCenter</set>
-               </property>
-               <property name="class" stdset="0">
-                <string>frameLogo</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_2">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Hospital</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelTitulo</string>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_3">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>10</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>10</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true">background: transparent; border: none;</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_4">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>60</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>60</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>framePerfil</string>
-            </property>
-            <layout class="QHBoxLayout" name="_2">
-             <property name="spacing">
-              <number>8</number>
-             </property>
-             <property name="leftMargin">
-              <number>10</number>
-             </property>
-             <property name="topMargin">
-              <number>6</number>
-             </property>
-             <property name="rightMargin">
-              <number>10</number>
-             </property>
-             <property name="bottomMargin">
-              <number>6</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_3">
-               <property name="minimumSize">
-                <size>
-                 <width>38</width>
-                 <height>38</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>38</width>
-                 <height>38</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>👨‍⚕️</string>
-               </property>
-               <property name="alignment">
-                <set>Qt::AlignCenter</set>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelImgPerfil</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <layout class="QVBoxLayout" name="_3">
-               <property name="spacing">
-                <number>2</number>
-               </property>
-               <item>
-                <widget class="QLabel" name="label_4">
-                 <property name="styleSheet">
-                  <string notr="true"/>
-                 </property>
-                 <property name="text">
-                  <string>Dr. Marquez</string>
-                 </property>
-                 <property name="class" stdset="0">
-                  <string>labelNombrePerfil</string>
-                 </property>
-                </widget>
-               </item>
-               <item>
-                <widget class="QLabel" name="label_5">
-                 <property name="styleSheet">
-                  <string notr="true"/>
-                 </property>
-                 <property name="text">
-                  <string>Medicina General</string>
-                 </property>
-                 <property name="class" stdset="0">
-                  <string>labelSeccionPerfil</string>
-                 </property>
-                </widget>
-               </item>
-              </layout>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_5">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>8</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>8</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true">background: transparent; border: none;</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_inicio">
-            <property name="styleSheet">
-             <string notr="true"/>
             </property>
             <property name="text">
-             <string>  🏠   Inicio</string>
+             <string>✚</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
             </property>
             <property name="class" stdset="0">
-             <string>navItem</string>
+             <string>frameLogo</string>
             </property>
            </widget>
           </item>
           <item>
-           <widget class="QPushButton" name="pushButton_2">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
+           <widget class="QLabel" name="label_2">
             <property name="text">
-             <string>  👥   Pacientes</string>
+             <string>Hospital</string>
             </property>
             <property name="class" stdset="0">
-             <string>navActivo</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_consultas">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="text">
-             <string>  📋   Consultas</string>
-            </property>
-            <property name="class" stdset="0">
-             <string>navItem</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_historial">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="text">
-             <string>  📁   Historial</string>
-            </property>
-            <property name="class" stdset="0">
-             <string>navItem</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_configuracion">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="text">
-             <string>  ⚙️   Configuración</string>
-            </property>
-            <property name="class" stdset="0">
-             <string>navItem</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <spacer name="verticalSpacer_2">
-            <property name="orientation">
-             <enum>Qt::Vertical</enum>
-            </property>
-            <property name="sizeHint" stdset="0">
-             <size>
-              <width>0</width>
-              <height>0</height>
-             </size>
-            </property>
-           </spacer>
-          </item>
-          <item>
-           <widget class="QPushButton" name="btn_salir">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="text">
-             <string>  🚪   Salir</string>
-            </property>
-            <property name="class" stdset="0">
-             <string>navItem</string>
+             <string>labelTitulo</string>
             </property>
            </widget>
           </item>
@@ -619,931 +346,266 @@ QPushButton.navItem:hover {
         </widget>
        </item>
        <item>
-        <widget class="QFrame" name="frameContenido">
-         <property name="styleSheet">
-          <string notr="true"/>
+        <widget class="QFrame" name="frame_3">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>10</height>
+          </size>
          </property>
-         <layout class="QVBoxLayout" name="verticalLayout_2">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>10</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background: transparent; border: none;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_4">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>60</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>60</height>
+          </size>
+         </property>
+         <property name="class" stdset="0">
+          <string>framePerfil</string>
+         </property>
+         <layout class="QHBoxLayout" name="_2">
           <property name="spacing">
-           <number>0</number>
+           <number>8</number>
           </property>
           <property name="leftMargin">
-           <number>24</number>
+           <number>10</number>
           </property>
           <property name="topMargin">
+           <number>6</number>
+          </property>
+          <property name="rightMargin">
+           <number>10</number>
+          </property>
+          <property name="bottomMargin">
+           <number>6</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="label_3">
+            <property name="minimumSize">
+             <size>
+              <width>38</width>
+              <height>38</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>38</width>
+              <height>38</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>‍⚕️</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="class" stdset="0">
+             <string>labelImgPerfil</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="_3">
+            <property name="spacing">
+             <number>2</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="label_4">
+              <property name="text">
+               <string>Dr. Marquez</string>
+              </property>
+              <property name="class" stdset="0">
+               <string>labelNombrePerfil</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_5">
+              <property name="text">
+               <string>Medicina General</string>
+              </property>
+              <property name="class" stdset="0">
+               <string>labelSeccionPerfil</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_5">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>8</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>8</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background: transparent; border: none;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_inicio">
+         <property name="text">
+          <string>  🏠   Inicio</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navItem</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="pushButton_2">
+         <property name="text">
+          <string>  👥   Pacientes</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navActivo</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_consultas">
+         <property name="text">
+          <string>     Consultas</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navItem</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_historial">
+         <property name="text">
+          <string>  📁   Historial</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navItem</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_configuracion">
+         <property name="text">
+          <string>  ⚙️   Configuración</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navItem</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="verticalSpacer_2">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>0</width>
+           <height>0</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_salir">
+         <property name="text">
+          <string>  🚪   Salir</string>
+         </property>
+         <property name="class" stdset="0">
+          <string>navItem</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="frameContenido">
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <property name="spacing">
+        <number>16</number>
+       </property>
+       <property name="leftMargin">
+        <number>24</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>24</number>
+       </property>
+       <property name="bottomMargin">
+        <number>20</number>
+       </property>
+       <item>
+        <widget class="QFrame" name="frame_6">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>56</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>56</height>
+          </size>
+         </property>
+         <property name="class" stdset="0">
+          <string>frameSub</string>
+         </property>
+         <layout class="QHBoxLayout" name="_4">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <property name="leftMargin">
            <number>0</number>
           </property>
           <property name="rightMargin">
-           <number>24</number>
-          </property>
-          <property name="bottomMargin">
-           <number>20</number>
+           <number>0</number>
           </property>
           <item>
-           <widget class="QFrame" name="frame_6">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>56</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>56</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true"/>
+           <widget class="QLabel" name="label_6">
+            <property name="text">
+             <string>Lista de Pacientes</string>
             </property>
             <property name="class" stdset="0">
-             <string>frameSub</string>
-            </property>
-            <layout class="QHBoxLayout" name="_4">
-             <property name="spacing">
-              <number>12</number>
-             </property>
-             <property name="leftMargin">
-              <number>0</number>
-             </property>
-             <property name="rightMargin">
-              <number>0</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_6">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Lista de Pacientes</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelSub</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <spacer name="horizontalSpacer_4">
-               <property name="orientation">
-                <enum>Qt::Horizontal</enum>
-               </property>
-               <property name="sizeHint" stdset="0">
-                <size>
-                 <width>0</width>
-                 <height>0</height>
-                </size>
-               </property>
-              </spacer>
-             </item>
-             <item>
-              <widget class="QLineEdit" name="lineEdit">
-               <property name="minimumSize">
-                <size>
-                 <width>220</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>220</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="placeholderText">
-                <string>🔍  Buscar...</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QPushButton" name="btn_nuevo_paciente">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>+ Nuevo</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnPrimario</string>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_7">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>16</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>16</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true">background: transparent; border: none;</string>
+             <string>labelSub</string>
             </property>
            </widget>
           </item>
           <item>
-           <widget class="QFrame" name="frame_8">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>40</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>40</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>frameCol</string>
-            </property>
-            <layout class="QHBoxLayout" name="_5">
-             <property name="spacing">
-              <number>0</number>
-             </property>
-             <property name="leftMargin">
-              <number>14</number>
-             </property>
-             <property name="topMargin">
-              <number>0</number>
-             </property>
-             <property name="rightMargin">
-              <number>14</number>
-             </property>
-             <property name="bottomMargin">
-              <number>0</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_7">
-               <property name="minimumSize">
-                <size>
-                 <width>70</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>70</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>ID</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_8">
-               <property name="minimumSize">
-                <size>
-                 <width>200</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>200</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Nombre</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_9">
-               <property name="minimumSize">
-                <size>
-                 <width>60</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>60</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Edad</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_10">
-               <property name="minimumSize">
-                <size>
-                 <width>140</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>140</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Área</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_11">
-               <property name="minimumSize">
-                <size>
-                 <width>100</width>
-                 <height>0</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>100</width>
-                 <height>16777215</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Estado</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_12">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Acciones</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelCol</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <spacer name="horizontalSpacer_5">
-               <property name="orientation">
-                <enum>Qt::Horizontal</enum>
-               </property>
-               <property name="sizeHint" stdset="0">
-                <size>
-                 <width>0</width>
-                 <height>0</height>
-                </size>
-               </property>
-              </spacer>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_9">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>6</height>
-             </size>
-            </property>
-            <property name="maximumSize">
-             <size>
-              <width>16777215</width>
-              <height>6</height>
-             </size>
-            </property>
-            <property name="styleSheet">
-             <string notr="true">background: transparent; border: none;</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_10">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>frameFila1</string>
-            </property>
-            <layout class="QHBoxLayout" name="_6">
-             <property name="spacing">
-              <number>0</number>
-             </property>
-             <property name="leftMargin">
-              <number>14</number>
-             </property>
-             <property name="topMargin">
-              <number>0</number>
-             </property>
-             <property name="rightMargin">
-              <number>14</number>
-             </property>
-             <property name="bottomMargin">
-              <number>0</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_13">
-               <property name="minimumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>001</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelId</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_14">
-               <property name="minimumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Nombre</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_15">
-               <property name="minimumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>0</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_16">
-               <property name="minimumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>tipo</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_17">
-               <property name="minimumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Activo</string>
-               </property>
-               <property name="alignment">
-                <set>Qt::AlignCenter</set>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelVerde</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <spacer name="horizontalSpacer_2">
-               <property name="orientation">
-                <enum>Qt::Horizontal</enum>
-               </property>
-               <property name="sizeHint" stdset="0">
-                <size>
-                 <width>0</width>
-                 <height>0</height>
-                </size>
-               </property>
-              </spacer>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_8">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Ver</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnVer</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_9">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>✏</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnEditar</string>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_11">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>frameFila2</string>
-            </property>
-            <layout class="QHBoxLayout" name="_7">
-             <property name="spacing">
-              <number>0</number>
-             </property>
-             <property name="leftMargin">
-              <number>14</number>
-             </property>
-             <property name="topMargin">
-              <number>0</number>
-             </property>
-             <property name="rightMargin">
-              <number>14</number>
-             </property>
-             <property name="bottomMargin">
-              <number>0</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_18">
-               <property name="minimumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>002</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelId</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_19">
-               <property name="minimumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Nombre</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_20">
-               <property name="minimumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>0</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_21">
-               <property name="minimumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>tipo</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_22">
-               <property name="minimumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Consulta</string>
-               </property>
-               <property name="alignment">
-                <set>Qt::AlignCenter</set>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelAmarillo</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <spacer name="horizonalSpacer">
-               <property name="orientation">
-                <enum>Qt::Horizontal</enum>
-               </property>
-               <property name="sizeHint" stdset="0">
-                <size>
-                 <width>0</width>
-                 <height>0</height>
-                </size>
-               </property>
-              </spacer>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_10">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Ver</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnVer</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_11">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>✏</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnEditar</string>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <widget class="QFrame" name="frame_12">
-            <property name="styleSheet">
-             <string notr="true"/>
-            </property>
-            <property name="class" stdset="0">
-             <string>frameFila1</string>
-            </property>
-            <layout class="QHBoxLayout" name="_8">
-             <property name="spacing">
-              <number>0</number>
-             </property>
-             <property name="leftMargin">
-              <number>14</number>
-             </property>
-             <property name="topMargin">
-              <number>0</number>
-             </property>
-             <property name="rightMargin">
-              <number>14</number>
-             </property>
-             <property name="bottomMargin">
-              <number>0</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="label_23">
-               <property name="minimumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>70</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>003</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelId</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_24">
-               <property name="minimumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>200</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Nombre</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_25">
-               <property name="minimumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>60</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>0</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_26">
-               <property name="minimumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>140</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>tipo</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelNombre</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QLabel" name="label_27">
-               <property name="minimumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="maximumSize">
-                <size>
-                 <width>80</width>
-                 <height>50</height>
-                </size>
-               </property>
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Crítico</string>
-               </property>
-               <property name="alignment">
-                <set>Qt::AlignCenter</set>
-               </property>
-               <property name="class" stdset="0">
-                <string>labelRojo</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <spacer name="horizontalSpacer_3">
-               <property name="orientation">
-                <enum>Qt::Horizontal</enum>
-               </property>
-               <property name="sizeHint" stdset="0">
-                <size>
-                 <width>0</width>
-                 <height>0</height>
-                </size>
-               </property>
-              </spacer>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_12">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>Ver</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnVer</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QPushButton" name="pushButton_13">
-               <property name="styleSheet">
-                <string notr="true"/>
-               </property>
-               <property name="text">
-                <string>✏</string>
-               </property>
-               <property name="class" stdset="0">
-                <string>btnEditar</string>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </widget>
-          </item>
-          <item>
-           <spacer name="verticalSpacer">
+           <spacer name="horizontalSpacer_4">
             <property name="orientation">
-             <enum>Qt::Vertical</enum>
+             <enum>Qt::Horizontal</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -1554,136 +616,57 @@ QPushButton.navItem:hover {
            </spacer>
           </item>
           <item>
-           <layout class="QHBoxLayout" name="frame9">
-            <item>
-             <spacer name="horizontalSpacer">
-              <property name="orientation">
-               <enum>Qt::Horizontal</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>0</width>
-                <height>0</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-            <item>
-             <widget class="QLabel" name="label_28">
-              <property name="styleSheet">
-               <string notr="true"/>
-              </property>
-              <property name="text">
-               <string>Mostrando 3 de 0 pacientes</string>
-              </property>
-              <property name="class" stdset="0">
-               <string>labelPaginas</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_14">
-              <property name="minimumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="maximumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="styleSheet">
-               <string notr="true"/>
-              </property>
-              <property name="text">
-               <string>‹</string>
-              </property>
-              <property name="class" stdset="0">
-               <string>btnAbajoIzquierda</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_15">
-              <property name="minimumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="maximumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="styleSheet">
-               <string notr="true"/>
-              </property>
-              <property name="text">
-               <string>1</string>
-              </property>
-              <property name="class" stdset="0">
-               <string>btnAbajoSeleccionado</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_16">
-              <property name="minimumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="maximumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="styleSheet">
-               <string notr="true"/>
-              </property>
-              <property name="text">
-               <string>2</string>
-              </property>
-              <property name="class" stdset="0">
-               <string>btnAabajoOtros</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="pushButton_17">
-              <property name="minimumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="maximumSize">
-               <size>
-                <width>30</width>
-                <height>30</height>
-               </size>
-              </property>
-              <property name="styleSheet">
-               <string notr="true"/>
-              </property>
-              <property name="text">
-               <string>›</string>
-              </property>
-              <property name="class" stdset="0">
-               <string>btnAbajoDerecha</string>
-              </property>
-             </widget>
-            </item>
-           </layout>
+           <widget class="QLineEdit" name="lineEdit">
+            <property name="minimumSize">
+             <size>
+              <width>220</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>220</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="placeholderText">
+             <string>🔍  Buscar paciente...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_nuevo_paciente">
+            <property name="text">
+             <string>+ Nuevo Paciente</string>
+            </property>
+            <property name="class" stdset="0">
+             <string>btnPrimario</string>
+            </property>
+           </widget>
           </item>
          </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="tableWidget">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="verticalScrollBarPolicy">
+          <enum>Qt::ScrollBarAsNeeded</enum>
+         </property>
+         <property name="horizontalScrollBarPolicy">
+          <enum>Qt::ScrollBarAlwaysOff</enum>
+         </property>
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectRows</enum>
+         </property>
+         <property name="showGrid">
+          <bool>false</bool>
+         </property>
         </widget>
        </item>
       </layout>
